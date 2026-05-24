@@ -120,7 +120,7 @@ if(strncmp(command,"!",1)==0)
     if (len > 0)
         last = cmd[lengg-1]; 
  background = 0; 
-char * copy;
+char copy[BUFFER_SIZE];
 strcpy(copy,cmd);
 if(last == '&') {  background =1; copy[lengg-1]='\0'; } 
 
